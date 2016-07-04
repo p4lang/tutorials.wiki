@@ -1,3 +1,1 @@
-To run:
 
-p4c-bmv2 --json PPPoE_switch.json PPPoE_switch.p4 
